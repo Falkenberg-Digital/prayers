@@ -30,5 +30,4 @@ is needed. The first visit downloads about 38 MB (the voice and eSpeak), which t
 
 ## Licences
 
-Model: tiny-voca-de (Apache-2.0). Phonemes: eSpeak NG (GPL-3.0; publishing the site distributes it).
-Runtime: ONNX Runtime Web (MIT). The audio carries an inaudible mark that identifies it as AI-generated.
+See [Licences](../README.md#licences) in the repository README.
