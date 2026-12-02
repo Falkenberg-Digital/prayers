@@ -1,0 +1,4 @@
+# Rendered audio from tools/speak_fixed.py
+/out/
+__pycache__/
+.DS_Store

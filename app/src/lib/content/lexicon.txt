@@ -1,0 +1,56 @@
+# Pronunciations for prayer and church words that eSpeak NG gets wrong.
+# Format: word, then the phonemes separated by spaces. Put ˈ after the vowel
+# with the main stress and ˌ after one with secondary stress.
+# Matching ignores upper/lower case and only takes whole words.
+# The phonemes must come from the model's inventory (as speak_fixed.py prints them).
+
+# Old church words
+gebenedeit        ɡ ə b eː n eː d aɪˈ t
+gebenedeite       ɡ ə b eː n eː d aɪˈ t ə
+gebenedeiter      ɡ ə b eː n eː d aɪˈ t ɜ
+benedeiung        b eː n eː d aɪˈ ʊ ŋ
+missetat          m ɪˈ s ə t ɑːˌ t
+missetaten        m ɪˈ s ə t ɑːˌ t ə n
+immerdar          ɪ m ɜ d ɑːˈ ɾ
+allezeit          aˈ l ə ts aɪˌ t
+fürwahr           f yː ɾ v ɑːˈ ɾ
+dieweil           d iː v aɪˈ l
+hinwegnimmst      h ɪ n v ɛˈ k n ɪ m s t
+barmherzig        b a ɾ m h ɛˈ ɾ ts ɪ ç
+barmherzige       b a ɾ m h ɛˈ ɾ ts ɪ ɡ ə
+barmherzigkeit    b a ɾ m h ɛˈ ɾ ts ɪ ç k aɪˌ t
+vergebung         f ɛ ɾ ɡ eːˈ b ʊ ŋ
+amen              ɑːˈ m ɛ n
+unsern            ʊˈ n z ɜ n
+hinabgestiegen    h ɪ n aˈ p ɡ ə ʃ t iːˌ ɡ ə n
+wohlan            v oː l aˈ n
+fürsprecherin     f yːˈ ɾ ʃ p ɾ ɛ ç ə r ɪ n
+wiedergefunden    v iːˈ d ɜ ɡ ə f ʊˌ n d ə n
+
+# Names
+maria             m a r iːˈ a
+mariä             m a r iːˈ ɛ
+pilatus           p iː l ɑːˈ t ʊ s
+pontius           p ɔˈ n ts iː ʊ s
+messias           m ɛ s iːˈ a s
+bethlehem         b eːˈ t l ə h ɛ m
+betlehem          b eːˈ t l ə h ɛ m
+elisabet          eː l iːˈ z a b ɛ t
+elisabeth         eː l iːˈ z a b ɛ t
+kana              k ɑːˈ n a
+evas              eːˈ f a s
+eva               eːˈ f a
+jerusalem         j eː r uːˈ z a l ɛ m
+nazareth          n ɑːˈ ts a r ɛ t
+david             d ɑːˈ f iː t
+abraham           ɑːˈ b r a h a m
+
+# Latin, Greek, Hebrew
+halleluja         h a l eː l uːˈ j ɑː
+hosianna          h oː z iː aˈ n a
+kyrie             k yːˈ r iː ə
+eleison           eː l eːˈ iː z ɔ n
+gloria            ɡ l oːˈ r iː a
+magnificat        m a ɡ n iːˈ f iː k a t
+benedictus        b eː n eː d ɪˈ k t ʊ s
+sanctus           z aˈ ŋ k t ʊ s

@@ -1,0 +1,2 @@
+Im Namen des Vaters | und des Sohnes | und des Heiligen Geistes.
+{pause=0.7 speed=0.95 range=0.4} Amen.
