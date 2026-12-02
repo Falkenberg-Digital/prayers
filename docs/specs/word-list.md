@@ -22,6 +22,6 @@ gebenedeit        ɡ ə b eː n eː d aɪˈ t
 
 - Every phoneme must be in the model's inventory (`de_symbols.json`); otherwise the list is rejected with the line number.
 - Copy phonemes from the phoneme panel of the app or the command line output.
-- After a change, regenerate the parity fixtures ([decision 0004](/decisions/0004-phoneme-parity-with-python.md)).
+- After a change, regenerate the parity fixtures ([decision 0004](../decisions/0004-phoneme-parity-with-python.md)).
 
-How listed words are applied: [decision 0005](/decisions/0005-pronunciation-word-list.md).
+How listed words are applied: [decision 0005](../decisions/0005-pronunciation-word-list.md).

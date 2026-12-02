@@ -16,7 +16,7 @@ Read straight through, the female voice sounded hectic. Pauses at every comma so
 
 # Decision
 
-Pauses come only from `|` breath marks and sentence ends ([markup](/specs/prayer-markup.md)); a phrase ending at a breath mark gets a comma so the melody stays open. Defaults: speed 0.8, pitch range 0.7, 0.3 s per breath, 0.5 s per sentence. A line can set its own pause, speed and range (used for a slow, calm "Amen"). The exhale after each phrase is faded out by a loudness and noisiness rule; the length stays the same.
+Pauses come only from `|` breath marks and sentence ends ([markup](../specs/prayer-markup.md)); a phrase ending at a breath mark gets a comma so the melody stays open. Defaults: speed 0.8, pitch range 0.7, 0.3 s per breath, 0.5 s per sentence. A line can set its own pause, speed and range (used for a slow, calm "Amen"). The exhale after each phrase is faded out by a loudness and noisiness rule; the length stays the same.
 
 # Consequences
 

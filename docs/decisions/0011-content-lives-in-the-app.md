@@ -12,7 +12,7 @@ x-gebete-decided: "2026-12-02"
 
 # Context
 
-Before [0012](/decisions/0012-own-repository-next-to-tiny-voca-de.md) the command line tool lived in an `out/` folder with its own copies of the prayers and the word list, and the first web version had copies too, so the texts could drift apart.
+Before [0012](0012-own-repository-next-to-tiny-voca-de.md) the command line tool lived in an `out/` folder with its own copies of the prayers and the word list, and the first web version had copies too, so the texts could drift apart.
 
 # Decision
 
@@ -23,7 +23,7 @@ The texts live in `app/src/lib/content/prayers/*.txt` and `app/src/lib/content/l
 # Consequences
 
 - Edit prayers and the word list only in `app/src/lib/content/`.
-- After changing them, regenerate the parity fixtures ([0004](/decisions/0004-phoneme-parity-with-python.md)).
+- After changing them, regenerate the parity fixtures ([0004](0004-phoneme-parity-with-python.md)).
 - Pages use only `PRAYERS` and `findPrayer`, so the app could later get texts from the database without changing them. But the parity fixtures and the command line tool read the files directly. If texts move into MariaDB, either the files stay the source and are loaded into the database, or the tools need an export from it. Decide this in a new record when it comes.
 
 # Alternatives considered

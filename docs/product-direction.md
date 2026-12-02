@@ -25,6 +25,6 @@ Checking the learner's own pronunciation needs speech recognition and is a much 
 
 # Constraints known so far
 
-- Hosting is a PHP and MariaDB webspace; no Node.js on the server ([decision 0001](/decisions/0001-static-site-on-php-webspace.md)).
-- Learning progress will need persistence later ([decision 0006](/decisions/0006-storage-interface.md)).
-- The Rosary mysteries may come back later ([decision 0010](/decisions/0010-single-prayers-only.md)).
+- Hosting is a PHP and MariaDB webspace; no Node.js on the server ([decision 0001](decisions/0001-static-site-on-php-webspace.md)).
+- Learning progress will need persistence later ([decision 0006](decisions/0006-storage-interface.md)).
+- The Rosary mysteries may come back later ([decision 0010](decisions/0010-single-prayers-only.md)).

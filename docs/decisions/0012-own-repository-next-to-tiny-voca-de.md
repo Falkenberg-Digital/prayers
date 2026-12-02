@@ -27,7 +27,7 @@ Our work needs only a few things from tiny-voca-de: the model files (`weights/ti
   ```
 
 - The clone is found through `TINY_VOCA_DIR` (default `../tiny-voca-de`).
-- `upstream.json` pins the upstream commit and release and the SHA-256 of each file we use. `app/scripts/vendor.mjs` and `tools/upstream.py` refuse files that differ, so a new voice cannot slip past the [parity test](/decisions/0004-phoneme-parity-with-python.md).
+- `upstream.json` pins the upstream commit and release and the SHA-256 of each file we use. `app/scripts/vendor.mjs` and `tools/upstream.py` refuse files that differ, so a new voice cannot slip past the [parity test](0004-phoneme-parity-with-python.md).
 - The Python tools run with the clone's environment: `../tiny-voca-de/.venv/bin/python tools/speak_fixed.py`.
 - The superseded plain JavaScript version (`web/`) was removed; rendered audio in `out/` is not committed.
 

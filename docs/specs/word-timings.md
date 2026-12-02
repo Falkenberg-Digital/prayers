@@ -32,7 +32,7 @@ generated:
 ```
 
 - `format`: always this string; readers check it (`isTimings`).
-- `text`: the [marked-up text](/specs/prayer-markup.md) that was read.
+- `text`: the [marked-up text](prayer-markup.md) that was read.
 - `words[].i`: index of the written word in `text`; `from` and `to` are its character offsets (end exclusive).
 - `start`, `end`: seconds in the audio, rounded to milliseconds.
 - `phrase`: number of the phrase, counting from 0.
@@ -49,4 +49,4 @@ Gegrüßet <00:00:00.811>seist <00:00:01.141>du, <00:00:01.248>Maria, …
 
 # Re-applying
 
-Show the text with `ReadingView` (or `readingPieces`) and call `wordAt(words, audio.currentTime)` every frame; see `src/routes/player/+page.svelte`. Implementation: `src/lib/engine/timing.ts`; why: [decision 0008](/decisions/0008-word-timings.md).
+Show the text with `ReadingView` (or `readingPieces`) and call `wordAt(words, audio.currentTime)` every frame; see `src/routes/player/+page.svelte`. Implementation: `src/lib/engine/timing.ts`; why: [decision 0008](../decisions/0008-word-timings.md).

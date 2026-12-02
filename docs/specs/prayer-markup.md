@@ -30,4 +30,4 @@ Gegrüßet seist du, Maria, voll der Gnade, | der Herr ist mit dir.
 
 # Words
 
-The written words of a text are the matches of `[\p{L}\p{N}]+(?:['’-][\p{L}\p{N}]+)*` outside the `{…}` settings, numbered from 0 (`markupWords`). These numbers are the `i` of the [word timings](/specs/word-timings.md).
+The written words of a text are the matches of `[\p{L}\p{N}]+(?:['’-][\p{L}\p{N}]+)*` outside the `{…}` settings, numbered from 0 (`markupWords`). These numbers are the `i` of the [word timings](word-timings.md).

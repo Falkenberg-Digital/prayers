@@ -16,7 +16,7 @@ The owner wants the word being spoken highlighted during playback, and the timin
 
 # Decision
 
-The model already returns how many frames each token lasts; summed per word they give each word's start and end with no extra analysis. Written words are matched to spoken words one to one when the counts agree, otherwise spread evenly over the phrase. Exports: a JSON file and WebVTT subtitles ([format](/specs/word-timings.md)); the player page re-applies a WAV with its JSON.
+The model already returns how many frames each token lasts; summed per word they give each word's start and end with no extra analysis. Written words are matched to spoken words one to one when the counts agree, otherwise spread evenly over the phrase. Exports: a JSON file and WebVTT subtitles ([format](../specs/word-timings.md)); the player page re-applies a WAV with its JSON.
 
 # Consequences
 

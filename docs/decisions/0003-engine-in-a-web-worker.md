@@ -16,7 +16,7 @@ Making speech takes CPU time (eSpeak, text preparation, the model). In the page 
 
 # Decision
 
-Everything under `src/lib/engine/` is plain TypeScript with no Svelte or DOM code. It runs in one module worker (`worker.ts`); the page talks to it only through `EngineClient` and the typed messages of the [engine worker protocol](/specs/engine-worker.md). The model is reached through a `Synthesizer` interface, so the reader can be tested with a fake model.
+Everything under `src/lib/engine/` is plain TypeScript with no Svelte or DOM code. It runs in one module worker (`worker.ts`); the page talks to it only through `EngineClient` and the typed messages of the [engine worker protocol](../specs/engine-worker.md). The model is reached through a `Synthesizer` interface, so the reader can be tested with a fake model.
 
 # Consequences
 

@@ -12,7 +12,7 @@ x-gebete-decided: "2026-12-02"
 
 # Context
 
-The site is static ([0001](/decisions/0001-static-site-on-php-webspace.md)), so any static host can serve it. The owner asked for it to be published on GitHub Pages from the repository `Falkenberg-Digital/prayers`. There, the site is served from a subfolder (`https://falkenberg-digital.github.io/prayers/`), not from the domain root.
+The site is static ([0001](0001-static-site-on-php-webspace.md)), so any static host can serve it. The owner asked for it to be published on GitHub Pages from the repository `Falkenberg-Digital/prayers`. There, the site is served from a subfolder (`https://falkenberg-digital.github.io/prayers/`), not from the domain root.
 
 # Decision
 
@@ -22,7 +22,7 @@ The site is static ([0001](/decisions/0001-static-site-on-php-webspace.md)), so 
 
 # Consequences
 
-- GitHub Pages ignores `.htaccess`. It sets its own caching (about ten minutes for every file) and file types; the versioned folders of the runtime files ([0007](/decisions/0007-one-onnx-thread.md)) still make sure nobody mixes old and new files.
+- GitHub Pages ignores `.htaccess`. It sets its own caching (about ten minutes for every file) and file types; the versioned folders of the runtime files ([0007](0007-one-onnx-thread.md)) still make sure nobody mixes old and new files.
 - The published site is public, so eSpeak NG (GPL-3.0) is distributed from it; its source is the public `espeak-ng` package.
 - The free GitHub plan publishes Pages only from public repositories, so `Falkenberg-Digital/prayers` was made public: the code, the decision records and the prayer texts are visible to everyone. Before that, the commit author email was replaced with the owner's GitHub noreply address.
 - Links must keep going through `resolve()` and `asset()`: a hard-coded `/...` would point outside the subfolder.
@@ -30,7 +30,7 @@ The site is static ([0001](/decisions/0001-static-site-on-php-webspace.md)), so 
 # Alternatives considered
 
 - Building on a developer machine and uploading by hand: easy to forget, and nothing checks the build.
-- Committing the model to this repository for the build: the release download with checksums gives the same files without 36 MB in every clone ([0012](/decisions/0012-own-repository-next-to-tiny-voca-de.md)).
+- Committing the model to this repository for the build: the release download with checksums gives the same files without 36 MB in every clone ([0012](0012-own-repository-next-to-tiny-voca-de.md)).
 
 # Record
 

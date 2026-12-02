@@ -37,8 +37,9 @@ for (const p of files(root)) {
 	}
 	for (const [, target] of text.matchAll(/\]\(([^)#\s]+)/g)) {
 		if (/^[a-z]+:/.test(target)) continue;
-		const t = target.startsWith('/') ? join(root, target) : join(dirname(p), target);
-		if (!existsSync(t)) problems.push(`${rel}: broken link ${target}`);
+		// Relative links only: GitHub reads a leading / as the repository root, not the bundle root.
+		if (target.startsWith('/')) problems.push(`${rel}: link ${target} must be relative`);
+		else if (!existsSync(join(dirname(p), target))) problems.push(`${rel}: broken link ${target}`);
 	}
 }
 console.log(problems.length ? problems : `OKF check ok (${files(root).length} files)`);

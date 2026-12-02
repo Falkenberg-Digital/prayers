@@ -16,7 +16,7 @@ eSpeak mispronounces old church words and names ("gebenedeit", "Pilatus", "Kyrie
 
 # Decision
 
-Words in `content/lexicon.txt` ([format](/specs/word-list.md)) are replaced by the stand-in word "Zebrafink", whose phonemes eSpeak gives the same in any context. The sentence is phonemized as a whole, then the listed phonemes are swapped in for the stand-in. If the stand-in does not come back cleanly, the sentence is phonemized without the word list.
+Words in `content/lexicon.txt` ([format](../specs/word-list.md)) are replaced by the stand-in word "Zebrafink", whose phonemes eSpeak gives the same in any context. The sentence is phonemized as a whole, then the listed phonemes are swapped in for the stand-in. If the stand-in does not come back cleanly, the sentence is phonemized without the word list.
 
 # Consequences
 
