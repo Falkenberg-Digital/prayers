@@ -1,9 +1,12 @@
 import { defineConfig } from 'vitest/config';
 import adapter from '@sveltejs/adapter-static';
 import { sveltekit } from '@sveltejs/kit/vite';
+import { runtimeFolders } from './scripts/runtime-files.mjs';
 
 export default defineConfig({
 	worker: { format: 'es' },
+	// Versioned folders of the runtime files (scripts/runtime-files.mjs), declared in src/app.d.ts.
+	define: { __RUNTIME_FOLDERS__: JSON.stringify(runtimeFolders) },
 	plugins: [
 		sveltekit({
 			compilerOptions: {

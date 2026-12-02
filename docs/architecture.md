@@ -34,7 +34,7 @@ generated:
 
 # Build and hosting
 
-`npm run build` writes static files to `build/` ([decision 0001](/decisions/0001-static-site-on-php-webspace.md)). `scripts/vendor.mjs` copies the runtime files into `static/` first: eSpeak NG, ONNX Runtime Web and the model files from the tiny-voca-de clone, checked against `upstream.json` ([decision 0012](/decisions/0012-own-repository-next-to-tiny-voca-de.md)). `static/.htaccess` sets file types and caching for Apache.
+`npm run build` writes static files to `build/` ([decision 0001](/decisions/0001-static-site-on-php-webspace.md)). `scripts/vendor.mjs` copies the runtime files into versioned folders of `static/` first ([decision 0007](/decisions/0007-one-onnx-thread.md)): eSpeak NG, ONNX Runtime Web and the model files from the tiny-voca-de clone, checked against `upstream.json` ([decision 0012](/decisions/0012-own-repository-next-to-tiny-voca-de.md)). `static/.htaccess` sets file types and caches hashed and versioned files for a year.
 
 # Checks
 

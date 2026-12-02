@@ -5,7 +5,10 @@ import type { EngineFiles } from '../engine/protocol.ts';
 
 export type EngineStatus = 'idle' | 'loading' | 'ready' | 'failed';
 
-const absolute = (path: Parameters<typeof asset>[0]) => new URL(asset(path), location.href).href;
+// The runtime files sit in versioned folders that scripts/vendor.mjs fills, so their paths are built here
+// and cannot be checked against the static/ file list that types asset().
+const absolute = (path: string) =>
+	new URL(asset(path as Parameters<typeof asset>[0]), location.href).href;
 
 export class Engine {
 	status = $state<EngineStatus>('idle');
@@ -40,13 +43,14 @@ export class Engine {
 			this.loaded = loaded;
 			this.total = total;
 		};
+		const { model, espeak, ort } = __RUNTIME_FOLDERS__;
 		const files: EngineFiles = {
-			model: absolute('model/tiny-voca-de.onnx'),
-			modelMeta: absolute('model/tiny-voca-de.json'),
-			symbols: absolute('model/de_symbols.json'),
-			espeakScript: absolute('vendor/espeak/espeak-ng.js'),
-			espeakWasm: absolute('vendor/espeak/espeak-ng.wasm'),
-			ort: absolute('vendor/ort/ort.wasm.min.mjs')
+			model: absolute(`${model}/tiny-voca-de.onnx`),
+			modelMeta: absolute(`${model}/tiny-voca-de.json`),
+			symbols: absolute(`${model}/de_symbols.json`),
+			espeakScript: absolute(`${espeak}/espeak-ng.js`),
+			espeakWasm: absolute(`${espeak}/espeak-ng.wasm`),
+			ort: absolute(`${ort}/ort.wasm.min.mjs`)
 		};
 		client.load(files, this.lexiconApplied).then(
 			(info) => {

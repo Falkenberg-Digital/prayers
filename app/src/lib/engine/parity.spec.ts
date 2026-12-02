@@ -15,7 +15,7 @@ import { Inventory, type ModelMeta, type SymbolTable } from './text/phonemes.ts'
 type Reference = Record<'plain' | 'lexicon', ([string[], number[]] | null)[]>;
 const python = pythonJson as unknown as Reference;
 // The model files as scripts/vendor.mjs copied and checked them (npm test runs it first).
-const model = new URL('../../../static/model/', import.meta.url);
+const model = new URL(`../../../static/${__RUNTIME_FOLDERS__.model}/`, import.meta.url);
 const read = <T>(path: string) => JSON.parse(readFileSync(new URL(path, model), 'utf8')) as T;
 
 let frontend: Frontend;

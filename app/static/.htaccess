@@ -12,17 +12,15 @@ AddType text/javascript .js .mjs
 AddType application/octet-stream .onnx
 AddType text/vtt .vtt
 
-# Long caching for files whose names never change content: the model and engine files are large.
-# After replacing the model, rename it or lower this.
-<IfModule mod_expires.c>
-	ExpiresActive On
-	ExpiresByType application/wasm "access plus 30 days"
-	ExpiresByType application/octet-stream "access plus 30 days"
-</IfModule>
+# Cache for a year what never changes under the same URL: the app's hashed files in _app/immutable/ and
+# the engine files, which sit in folders named by version (model/v0.1.1/, vendor/ort/1.31.1/, ...;
+# see scripts/runtime-files.mjs). A new model or runtime gets a new folder, so nobody keeps an old one.
+# Pages get no caching header: browsers check them again, so updates show up on the next visit.
+# <If> matches the whole path (FilesMatch would only see the file name); it needs Apache 2.4.
 <IfModule mod_headers.c>
-	<FilesMatch "^_app/immutable/">
+	<If "%{REQUEST_URI} =~ m#/(_app/immutable|model/[^/]+|vendor/(ort|espeak)/[^/]+)/#">
 		Header set Cache-Control "public, max-age=31536000, immutable"
-	</FilesMatch>
+	</If>
 </IfModule>
 
 # Compress text files on the way out.

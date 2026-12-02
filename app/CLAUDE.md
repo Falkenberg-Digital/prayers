@@ -63,6 +63,6 @@ src/lib/storage/     Store interface (LocalStore now, PHP API later)
 src/lib/state/       Settings, Engine, Playback, AppState (context)
 src/lib/components/  UI pieces
 src/routes/          /, /gebet/[id]/, /player/
-scripts/             vendor.mjs (runtime and pinned model files), okf-check.mjs
+scripts/             vendor.mjs and runtime-files.mjs (versioned runtime and model files), okf-check.mjs
 static/.htaccess     Apache file types and caching
 ```
