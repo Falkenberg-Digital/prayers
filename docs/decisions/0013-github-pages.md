@@ -2,7 +2,7 @@
 type: Decision
 title: "0013 Published on GitHub Pages"
 description: "A GitHub Actions workflow checks, builds and publishes the site on every push to main."
-status: draft
+status: stable
 tags: [hosting, deployment]
 generated:
   by: claude-code/claude-opus-5-5
@@ -24,7 +24,7 @@ The site is static ([0001](/decisions/0001-static-site-on-php-webspace.md)), so 
 
 - GitHub Pages ignores `.htaccess`. It sets its own caching (about ten minutes for every file) and file types; the versioned folders of the runtime files ([0007](/decisions/0007-one-onnx-thread.md)) still make sure nobody mixes old and new files.
 - The published site is public, so eSpeak NG (GPL-3.0) is distributed from it; its source is the public `espeak-ng` package.
-- The free GitHub plan does not publish Pages from private repositories. **Open:** make the repository public, move the organization to a paid plan, or publish from a separate public repository.
+- The free GitHub plan publishes Pages only from public repositories, so `Falkenberg-Digital/prayers` was made public: the code, the decision records and the prayer texts are visible to everyone. Before that, the commit author email was replaced with the owner's GitHub noreply address.
 - Links must keep going through `resolve()` and `asset()`: a hard-coded `/...` would point outside the subfolder.
 
 # Alternatives considered
@@ -34,4 +34,4 @@ The site is static ([0001](/decisions/0001-static-site-on-php-webspace.md)), so 
 
 # Record
 
-Requested by the project owner on 2026-12-02; workflow and base path set up by Claude Code. Draft until the repository visibility question above is settled and the first deployment works.
+Requested by the project owner on 2026-12-02, who chose to make the repository public (over a paid plan or a separate public repository for the built site). Workflow and base path set up by Claude Code; the first deployment to https://falkenberg-digital.github.io/prayers/ worked.

@@ -4,6 +4,15 @@ German Catholic prayers read aloud by [tiny-voca-de](https://github.com/marselne
 German text-to-speech model: a browser app and command line tools. Direction: a learning app for
 non-native speakers ([docs/product-direction.md](docs/product-direction.md)).
 
+## ▶ [Try it in your browser](https://falkenberg-digital.github.io/prayers/)
+
+Pick a prayer and press **Read aloud**: the voice runs entirely in your browser tab and underlines each word
+as it is spoken. Nothing is sent anywhere. The first visit downloads the voice (about 38 MB) once.
+
+Start with the [Ave Maria](https://falkenberg-digital.github.io/prayers/gebet/ave-maria/).
+
+## What is in this repository
+
 - [app/](app/README.md): the prayer reader, a static SvelteKit site that runs the voice in the browser.
 - [tools/](tools/): `speak_fixed.py` renders a prayer to WAV with word timings; `python-reference.py` writes
   the parity fixtures of the app.
