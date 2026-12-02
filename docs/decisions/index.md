@@ -12,3 +12,4 @@
 - [0010 Single prayers, no composed Rosary](0010-single-prayers-only.md) - Each prayer stands alone; the Rosary flow and its mysteries were removed for now.
 - [0011 Prayer texts live in the app](0011-content-lives-in-the-app.md) - One copy of the texts and word list, used by the app and the command line tool.
 - [0012 Own repository next to tiny-voca-de](0012-own-repository-next-to-tiny-voca-de.md) - Our work lives in prayers/; tiny-voca-de stays an untouched clone, pinned by commit and checksums.
+- [0013 Published on GitHub Pages](0013-github-pages.md) - A GitHub Actions workflow checks, builds and publishes the site on every push to main.

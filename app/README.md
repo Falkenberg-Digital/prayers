@@ -23,6 +23,12 @@ npm run build
 Upload everything in `build/` (including `.htaccess`) to the web root of the webspace. No server-side code
 is needed. The first visit downloads about 38 MB (the voice and eSpeak), which the browser then caches.
 
+For a subfolder, build with its path: `BASE_PATH=/prayers npm run build`.
+
+GitHub Pages: every push to `main` is checked, built and published by
+[../.github/workflows/pages.yml](../.github/workflows/pages.yml)
+([decision 0013](../docs/decisions/0013-github-pages.md)).
+
 ## Documentation
 
 - [CLAUDE.md](CLAUDE.md): commands, rules and layout for working on the code.

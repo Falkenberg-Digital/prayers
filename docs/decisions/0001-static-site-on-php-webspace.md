@@ -22,7 +22,7 @@ Use SvelteKit with `@sveltejs/adapter-static`. Every page is prerendered (`prere
 
 - Any feature that needs a server (saving progress, accounts) goes through a separate PHP API ([0006](/decisions/0006-storage-interface.md)).
 - Pages must not depend on request data at build time.
-- The site currently assumes it is served from the domain root; serving it from a subfolder needs `paths.base` in `vite.config.ts`.
+- The site is served from the domain root by default; for a subfolder, build with `BASE_PATH` (for example `/prayers` on GitHub Pages, [0013](/decisions/0013-github-pages.md)).
 
 # Alternatives considered
 

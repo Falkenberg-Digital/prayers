@@ -33,8 +33,10 @@ root):
 
 ## Rules
 
-- **Hosting is a PHP and MariaDB webspace.** No Node.js on the server; every page is prerendered
-  ([0001](../docs/decisions/0001-static-site-on-php-webspace.md)). Server features go through a PHP API behind
+- **Hosting is a PHP and MariaDB webspace, and GitHub Pages under `/prayers/`.** No Node.js on the server;
+  every page is prerendered ([0001](../docs/decisions/0001-static-site-on-php-webspace.md),
+  [0013](../docs/decisions/0013-github-pages.md)). Every link goes through `resolve()` or `asset()`, never a
+  hard-coded `/...`. Server features go through a PHP API behind
   `src/lib/storage/store.ts` ([0006](../docs/decisions/0006-storage-interface.md)).
 - **`src/lib/engine/` stays free of Svelte and DOM code.** It runs in a Web Worker and in Node tests
   ([0003](../docs/decisions/0003-engine-in-a-web-worker.md)).
